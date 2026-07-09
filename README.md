@@ -60,7 +60,7 @@ ollama pull qwen2.5:3b
 ollama pull qwen2.5:7b
 
 # Clone and run
-git clone https://github.com/Rachith-V/safety-eval-edge-slm
+git clone https://github.com/Rachith-V/safety-eval-edge-llm-slm
 cd safety-eval-edge-slm
 
 # Run full evaluation (all 3 models, ~90 queries)
